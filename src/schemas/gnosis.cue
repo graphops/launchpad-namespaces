@@ -97,7 +97,7 @@ package LaunchpadNamespaces
 					"app.launchpad.graphops.xyz/component":    "{{ $canonicalRelease }}"
 					"app.launchpad.graphops.xyz/scalingIndex": "{{ $deploymentIndex }}"
 				}
-				_template: {version: "0.13.2-canary.5"}
+				_template: {version: "0.13.2-canary.6"}
 			}
 
 			proxyd: {
@@ -108,7 +108,7 @@ package LaunchpadNamespaces
 					"app.launchpad.graphops.xyz/release":   "{{ $release }}"
 					"app.launchpad.graphops.xyz/component": "{{ $canonicalRelease }}"
 				}
-				_template: {version: "0.7.14-canary.14"}
+				_template: {version: "0.7.14-canary.15"}
 			}
 		}
 
