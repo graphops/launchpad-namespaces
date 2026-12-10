@@ -140,7 +140,7 @@ package LaunchpadNamespaces
 					"app.launchpad.graphops.xyz/scalingIndex": "{{ $deploymentIndex }}"
 				}
 				feature: #features.#nimbus
-				_template: {version: "0.6.18-canary.6"}
+				_template: {version: "0.6.18-canary.7"}
 			}
 
 			lighthouse: {
