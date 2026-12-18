@@ -51,7 +51,7 @@ package LaunchpadNamespaces
 				chart: {_repositories["prometheus-community"].charts["kube-prometheus-stack"]}
 				feature: #features.#metrics
 				_template: {
-					version:                    "96.5.0"
+					version:                    "96.8.1"
 					disableValidationOnInstall: true
 				}
 			}
