@@ -88,13 +88,13 @@ package LaunchpadNamespaces
 			"graph-node": {
 				chart: {_repositories.graphops.charts["graph-node"]}
 				feature: #features.#node
-				_template: {version: "0.6.15-canary.4"}
+				_template: {version: "0.6.15-canary.5"}
 			}
 
 			"graph-network-indexer": {
 				chart: {_repositories.graphops.charts["graph-network-indexer"]}
 				feature: #features.#network_indexer
-				_template: {version: "0.7.7-canary.60"}
+				_template: {version: "0.7.7-canary.61"}
 			}
 
 			"graph-toolbox": {
