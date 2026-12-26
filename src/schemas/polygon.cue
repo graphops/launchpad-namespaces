@@ -111,7 +111,7 @@ package LaunchpadNamespaces
 					"app.launchpad.graphops.xyz/scalingIndex": "{{ $deploymentIndex }}"
 				}
 				feature: #features.#erigon
-				_template: {version: "0.13.2-canary.9"}
+				_template: {version: "0.13.2-canary.10"}
 			}
 
 			heimdall: {
